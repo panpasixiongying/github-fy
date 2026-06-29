@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub 中文化",
+  "description": "将 github.com 界面的常用菜单、标题和提示翻译成中文。仅在 GitHub 主站运行。",
+  "version": "1.9.4.4",
+  "author": "沙漠之子 / Browser Extension Port",
+  "homepage_url": "https://github.com/maboloshi/github-chinese",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://github.com/*",
+    "https://fanyi.iflyrec.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "GitHub 中文化",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://github.com/*"
+      ],
+      "js": [
+        "locals.js",
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "minimum_chrome_version": "88"
+}

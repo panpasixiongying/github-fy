@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GitHub 中文化</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>GitHub 中文化</h1>
+        <p>仅在 github.com 生效</p>
+      </header>
+
+      <section class="settings" aria-label="设置">
+        <label class="setting">
+          <input id="enable_RegExp" type="checkbox">
+          <span>
+            <strong>正则翻译</strong>
+            <small>匹配动态数字、状态和提示文本</small>
+          </span>
+        </label>
+
+        <label class="setting">
+          <input id="enable_transDesc" type="checkbox">
+          <span>
+            <strong>描述翻译</strong>
+            <small>给仓库简介添加远程翻译按钮</small>
+          </span>
+        </label>
+
+        <label class="setting">
+          <input id="enable_missedTerms" type="checkbox">
+          <span>
+            <strong>记录未命中词条</strong>
+            <small>用于补充词库，默认关闭</small>
+          </span>
+        </label>
+      </section>
+
+      <section class="terms" aria-label="未命中词条">
+        <div>
+          <strong>未命中词条</strong>
+          <small id="stats">0 个页面，0 条词</small>
+        </div>
+        <div class="actions">
+          <button id="exportTerms" type="button">导出</button>
+          <button id="clearTerms" type="button">清空</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
